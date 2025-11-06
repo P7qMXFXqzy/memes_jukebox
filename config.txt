@@ -1,0 +1,8 @@
+volume = 0.07
+use images = r
+hide image after audio = y
+seconds = 10
+randomize seconds = y
+repetition allowed = n
+randomize volume = n
+random image position = y
